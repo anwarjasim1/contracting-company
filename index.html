@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>شركة مقاولات | تنفيذ وتشطيبات</title>
+  <meta name="description" content="شركة مقاولات: تنفيذ مشاريع، تشطيبات، ترميم. اطلب عرض سعر عبر واتساب." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<!-- زر التواصل الحالي (اتركه كما هو) فقط تأكد عنده id="contactBtn" -->
+<!-- مثال: <button class="btn btn-primary" id="contactBtn">تواصل</button> -->
+
+<!-- نافذة التواصل -->
+<div class="contact-modal" id="contactModal" aria-hidden="true">
+  <div class="contact-backdrop" data-close="1"></div>
+
+  <div class="contact-sheet" role="dialog" aria-modal="true" aria-label="خيارات التواصل">
+    <div class="contact-head">
+      <h3>اختر طريقة التواصل</h3>
+      <button class="contact-x" type="button" data-close="1" aria-label="إغلاق">✕</button>
+    </div>
+
+    <div class="contact-grid">
+      <a class="c-item" href="tel:+9647819924326">
+        <span class="c-ico">📞</span>
+        <span class="c-txt">
+          <b>الهاتف</b>
+          <small>اتصال مباشر</small>
+        </span>
+      </a>
+
+      <a class="c-item" target="_blank" href="https://wa.me/9647819924326?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1">
+        <span class="c-ico">💬</span>
+        <span class="c-txt">
+          <b>واتساب</b>
+          <small>رسالة سريعة</small>
+        </span>
+      </a>
+
+      <a class="c-item" target="_blank" href="https://instagram.com/USERNAME">
+        <span class="c-ico">📷</span>
+        <span class="c-txt">
+          <b>إنستقرام</b>
+          <small>الصفحة الرسمية</small>
+        </span>
+      </a>
+
+      <a class="c-item" target="_blank" href="viber://chat?number=%2B9647819924326">
+        <span class="c-ico">🟣</span>
+        <span class="c-txt">
+          <b>فايبر</b>
+          <small>محادثة</small>
+        </span>
+      </a>
+
+      <a class="c-item" target="_blank" href="https://t.me/USERNAME">
+        <span class="c-ico">✈️</span>
+        <span class="c-txt">
+          <b>تيليجرام</b>
+          <small>مراسلة</small>
+        </span>
+      </a>
+    </div>
+
+    <div class="contact-foot">
+      <small>بالضغط على أي خيار سيتم فتح التطبيق/الموقع.</small>
+    </div>
+  </div>
+</div>
+
+<body>
+
+<header class="site-header">
+  <nav class="nav container">
+    <div class="nav-right">
+      <a class="brand" href="#">
+        <span class="brand-badge">⚒</span>
+        <span>شركة البناء</span>
+      </a>
+    </div>
+
+    <div class="nav-center" id="navCenter">
+      <a href="#services" class="nav-link">الخدمات</a>
+      <a href="#projects" class="nav-link">الأعمال</a>
+      <a href="#contact" class="nav-link">تواصل</a>
+    </div>
+
+    <div class="nav-left">
+      <button class="btn btn-primary" id="contactBtn">تواصل</button>
+    </div>
+  </nav>
+</header>
+
+<main class="container">
+  <section class="hero" id="top">
+    <p class="tag">مقاولات • تنفيذ • تشطيبات</p>
+    <h1>نبني بثقة… ونُسلّم بجودة</h1>
+    <p class="lead">تنفيذ مشاريع سكنية وتجارية، تشطيبات داخلية، ترميم، وإدارة مشاريع.</p>
+
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#projects">شاهد الأعمال</a>
+      <a class="btn btn-ghost" href="#contact">اطلب عرض سعر</a>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <h2 class="section-title">الخدمات</h2>
+    <div class="grid cards">
+      <div class="card"><h3>تنفيذ مشاريع</h3><p>إدارة وتنفيذ كامل حتى التسليم.</p></div>
+      <div class="card"><h3>تشطيبات</h3><p>دهانات، جبس، أرضيات، إضاءة.</p></div>
+      <div class="card"><h3>ترميم</h3><p>صيانة ومعالجات وتجديد واجهات.</p></div>
+      <div class="card"><h3>إشراف هندسي</h3><p>متابعة وتنظيم ومواصفات.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <h2 class="section-title">الأعمال</h2>
+    <div class="grid projects">
+      <div class="project"><div class="thumb"></div><div class="meta"><b>فيلا سكنية</b><span>تشطيب كامل</span></div></div>
+      <div class="project"><div class="thumb"></div><div class="meta"><b>محل تجاري</b><span>واجهة + ديكور</span></div></div>
+      <div class="project"><div class="thumb"></div><div class="meta"><b>ترميم بناية</b><span>صيانة عامة</span></div></div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <h2 class="section-title">تواصل</h2>
+    <form class="contact-form" id="contactForm">
+      <input id="cName" type="text" placeholder="اسمك" required />
+      <input id="cCity" type="text" placeholder="المدينة" />
+      <textarea id="cMsg" rows="4" placeholder="تفاصيل الطلب..." required></textarea>
+      <button class="btn btn-primary" type="submit">إرسال واتساب</button>
+    </form>
+  </section>
+
+  <footer class="footer">© <span id="year"></span> شركة البناء</footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
